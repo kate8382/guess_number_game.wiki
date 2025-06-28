@@ -1,6 +1,4 @@
----
-title: OOP vs Procedural: My Refactoring Story
----
+# OOP vs Procedural: My Refactoring Story
 
 ## Table of Contents
 - [Why I Decided to Refactor](#why-i-decided-to-refactor)
